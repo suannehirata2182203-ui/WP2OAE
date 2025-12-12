@@ -1,0 +1,39 @@
+# Robots.txt for UAE Rewards Experience
+# https://uae-rewards-experience.com
+
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://uae-rewards-experience.com/sitemap.xml
+
+# Crawl-delay (optional, for polite crawling)
+Crawl-delay: 1
+
+# Specific rules for Google
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Allow Google Image bot
+User-agent: Googlebot-Image
+Allow: /
+
+# Disallow access to any potential admin or private directories
+# (Currently none exist, but included for best practice)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Allow access to all CSS and JS files for proper rendering
+Allow: /*.css$
+Allow: /*.js$
+
+# Host directive (canonical domain)
+Host: https://uae-rewards-experience.com
+
