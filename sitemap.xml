@@ -4,11 +4,11 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     
     <url>
-        <loc>https://uae-rewards-experience.com/</loc>
+        <loc>https://uae-rewards-experience.com/home.html</loc>
         <lastmod>2025-09-15</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
-        <xhtml:link rel="alternate" hreflang="en" href="https://uae-rewards-experience.com/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://uae-rewards-experience.com/home.html"/>
         <image:image>
             <image:loc>https://images.unsplash.com/photo-1512453979798-5ea266f8880c</image:loc>
             <image:title>Dubai skyline representing UAE reward cards experience</image:title>

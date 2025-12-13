@@ -134,10 +134,10 @@
         if (!DOM.cookieBanner) return;
 
         var isHomePage = window.location.pathname === '/' || 
-                         window.location.pathname === '/index.html' || 
-                         window.location.pathname.endsWith('/index.html') ||
+                         window.location.pathname === '/home.html' || 
+                         window.location.pathname.endsWith('/home.html') ||
                          window.location.pathname === '' ||
-                         window.location.pathname.split('/').pop() === 'index.html' ||
+                         window.location.pathname.split('/').pop() === 'home.html' ||
                          window.location.pathname.split('/').pop() === '';
 
         var cookieConsent = localStorage.getItem('cookieConsent');
